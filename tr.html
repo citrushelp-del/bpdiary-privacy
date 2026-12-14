@@ -16,27 +16,38 @@
     </nav>
     <h1>Gizlilik politikası</h1>
     <p class="lede">Tansiyon Günlüğü (BP Diary), manşonlu cihazınızdan yazdığınız tansiyon ölçümleri için çevrimdışı bir günlüktür. Bu telefon tansiyon ölçmez. Uygulama tıbbi cihaz değildir ve tanı koymaz.</p>
-    <p class="meta">Yürürlük: 20 Ekim 2026. Paket kimliği <code>com.presslog.bpdiary</code>. Kaynak metin İngilizcedir.</p>
+    <p class="meta">Yürürlük: 14 Aralık 2026. Paket kimliği <code>com.presslog.bpdiary</code>. Kaynak metin İngilizcedir.</p>
 
     <h2>Veri telefonda kalır</h2>
-    <p>Ölçümler, notlar, etiketler ve profiller cihazdaki bir veritabanında durur. Bize gönderilmez. Hesap yoktur ve günlüğün bulut kopyası yoktur.</p>
+    <p>Ölçümler, notlar, etiketler, ilaçlar, doz kaydı ve profiller cihazdaki şifreli bir veritabanında durur (SQLite3 Multiple Ciphers). Anahtarı telefonun anahtar deposunda tutulur. Bize gönderilmez. Hesap yoktur ve günlüğün bulut kopyası yoktur.</p>
     <p>Bu günlüğü toplamıyor, satmıyor ve paylaşmıyoruz. Analiz SDK’sı, reklam SDK’sı ve reklam tanımlayıcısı yoktur.</p>
     <p>1.1 sürümünden itibaren Android uygulamasının internet izni hiç yoktur. Satın almalar telefonunuzdaki Google Play Store uygulaması üzerinden yapılır.</p>
     <ul>
       <li>Büyük tansiyon, küçük tansiyon, nabız, tarih ve saat, notlar ve etiketler telefonda kalır.</li>
       <li>Profil adları, dil, sınıf rengi seçimi ve hatırlatma saatleri telefonda kalır.</li>
+      <li>İlaç adları, dozlar, hatırlatma saatleri ve alındı ya da atlandı kaydı telefonda kalır.</li>
       <li>Uygulamayı silmek, yedek dosyası kaydetmediyseniz veya kopya dışa aktarmadıysanız bu veriyi siler.</li>
     </ul>
 
     <h2>Hatırlatmalar</h2>
-    <p>Sabah ve akşam hatırlatmaları yerel bildirimdir. Hiçbir şey yüklenmez. Telefon, bildirim iznini yalnızca bir hatırlatmayı açarsanız ister. Reddederseniz hatırlatma kapalı kalır.</p>
+    <p>Sabah ve akşam hatırlatmaları yerel bildirimdir. Hiçbir şey yüklenmez. Telefon, bildirim iznini yalnızca bir hatırlatmayı açarsanız ister. Reddederseniz hatırlatma kapalı kalır. İlaç hatırlatmaları da aynı şekilde çalışır. Gizli modda bildirimler ne tansiyondan ne de bir ilaçtan söz eder.</p>
+
+    <h2>Bluetooth manşonlar</h2>
+    <p>“Bluetooth manşondan oku”ya dokunursanız uygulama standart bir Bluetooth tansiyon manşonu (Blood Pressure hizmeti <code>0x1810</code>) arar ve ölçümü, kontrol edip kaydetmeniz için forma yazar. Yalnızca siz o ekranda beklerken bağlanır. Ölçüm telefonda kalır.</p>
+    <p>Android 12 ve sonrasında uygulama, konum için kullanılmadığı belirtilen Yakındaki cihazlar iznini kullanır. Android 11 ve öncesinde Android, Bluetooth cihazlarını taramak için konum iznini zorunlu tutar; uygulama konumunuzu okumaz ve saklamaz. iOS’ta telefon Bluetooth izni ister.</p>
+
+    <h2>Uygulama kilidi ve biyometri</h2>
+    <p>Günlüğü bir PIN ile koruyabilirsiniz. PIN, telefonun anahtar deposunda yalnızca tuzlanmış bir özet olarak saklanır. Biyometrik kilit açmayı açarsanız telefonun kendi parmak izi veya yüz kontrolü evet ya da hayır yanıtı verir. Uygulama parmak izi veya yüz verisi almaz.</p>
+
+    <h2>Ana ekran widget’ı</h2>
+    <p>Android’de isteğe bağlı bir widget son ölçümünüzü ana ekranda gösterir. Uygulama kilidi veya gizli mod açıkken değer göstermez.</p>
 
     <h2>Sağlık uygulamaları</h2>
     <p>Apple Health ve Health Connect bağlı değildir. Bu sürümde günlük bu hizmetlere yazılmaz.</p>
 
     <h2>Ücretsiz deneme ve tek seferlik kilit</h2>
-    <p>Tüm özellikler 7 gün ücretsizdir. Deneme süresince ödeme yoktur ve hiçbir şey otomatik yenilenmez. Android’de deneme kaydı (yalnızca başlangıç zamanı ve uygulamanın gördüğü en son saat) telefonda, uygulamanın deposunda ve Google Play hizmetlerinin Block Store alanında bulut yedeği kapalı olarak tutulur; böylece uygulamayı yeniden kurmak ikinci bir deneme başlatmaz. Kayıt telefondan çıkmaz ve bize gelmez. iOS’ta deneme, App Store’daki ücretsiz (sıfır fiyatlı) bir ürünle başlar; bu yüzden denemeyi başlattığınızı Apple kaydeder. Bu kayıt bize gelmez.</p>
-    <p>7 gün sonra günlük, tek seferlik kilit satın alınana kadar kapalı kalır. Kapalıyken de ölçümleriniz telefonda durur. Google Play ürün kimliği <code>bpdiary_unlock</code>’dır. App Store’da aynı tek seferlik ürün kullanılır. Abonelik yoktur.</p>
+    <p>Tüm özellikler 7 gün ücretsizdir. Deneme süresince ödeme yoktur ve hiçbir şey otomatik yenilenmez. Android’de deneme kaydı (yalnızca başlangıç zamanı ve uygulamanın gördüğü en son saat) telefonda, uygulamanın deposunda ve Google Play hizmetlerinin Block Store alanında bulut yedeği kapalı olarak tutulur; böylece uygulamayı yeniden kurmak ikinci bir deneme başlatmaz. Aynı Block Store alanı, telefonun anahtar deposu sıfırlanırsa günlük yine açılabilsin diye günlük veritabanı anahtarının bir kopyasını tutar. İkisi de telefondan çıkmaz ve bize gelmez. iOS’ta deneme, App Store’daki ücretsiz (sıfır fiyatlı) bir ürünle başlar; bu yüzden denemeyi başlattığınızı Apple kaydeder. Bu kayıt bize gelmez.</p>
+    <p>7 gün sonra yeni ölçüm eklemek için tek seferlik kilit gerekir. O zamana kadar ölçümleriniz telefonda durur; onları okuyabilir ve dışa aktarabilirsiniz. Google Play ürün kimliği <code>bpdiary_unlock</code>’dır. App Store’da aynı tek seferlik ürün kullanılır. Abonelik yoktur.</p>
     <p>Ödemeyi Google Play veya Apple işler. Kart numaralarını biz işlemiyoruz, uygulama kart numaranızı, adınızı veya e-postanızı almaz. Fiyatı mağaza gösterir. Daha önce satın aldıysanız uygulamada geri yükleyin. Kilidin açık olduğuna dair bir not, mağazaya ulaşılamadığında geri yükleme için cihazda kalabilir. Uygulama satın almadaki mağaza imzasını telefonda doğrular; bize hiçbir şey gönderilmez.</p>
 
     <h2>Yedek dosyası</h2>

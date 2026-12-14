@@ -16,27 +16,38 @@
     </nav>
     <h1>Privacy policy</h1>
     <p class="lede">BP Diary (Tansiyon Günlüğü) is an offline diary for blood pressure readings you type from a cuff. This phone does not measure blood pressure. The app is not a medical device and does not diagnose you.</p>
-    <p class="meta">Effective 20 October 2026. Package id <code>com.presslog.bpdiary</code>. English is the source text.</p>
+    <p class="meta">Effective 14 December 2026. Package id <code>com.presslog.bpdiary</code>. English is the source text.</p>
 
     <h2>Data stays on your phone</h2>
-    <p>Readings, notes, tags, and profiles are stored in a database on the device. They are not sent to us. There is no account and no cloud copy of the diary.</p>
+    <p>Readings, notes, tags, medications, the dose log, and profiles are stored in an encrypted database on the device (SQLite3 Multiple Ciphers). Its key is kept in the phone’s keystore. They are not sent to us. There is no account and no cloud copy of the diary.</p>
     <p>We do not collect, sell, or share that diary. There is no analytics SDK, no advertising SDK, and no advertising identifier.</p>
     <p>From version 1.1 the Android app has no internet permission at all. Purchases go through the Google Play Store app on your phone.</p>
     <ul>
       <li>Systolic, diastolic, pulse, the date and time, notes, and tags stay on the phone.</li>
       <li>Profile names, language, category-color choice, and reminder times stay on the phone.</li>
+      <li>Medication names, doses, reminder times, and the taken or skipped log stay on the phone.</li>
       <li>Uninstalling the app deletes this data unless you saved a backup file or exported a copy.</li>
     </ul>
 
     <h2>Reminders</h2>
-    <p>Morning and evening reminders are local notifications. Nothing is uploaded. The phone asks for notification permission only if you turn a reminder on. If you decline, the reminder stays off.</p>
+    <p>Morning and evening reminders are local notifications. Nothing is uploaded. The phone asks for notification permission only if you turn a reminder on. If you decline, the reminder stays off. Medication reminders work the same way. In discreet mode, notifications name neither blood pressure nor a medication.</p>
+
+    <h2>Bluetooth cuffs</h2>
+    <p>If you tap “Read from Bluetooth cuff”, the app looks for a standard Bluetooth blood pressure cuff (Blood Pressure service <code>0x1810</code>) and fills the reading into the form for you to check and save. It connects only while you wait on that screen. The reading stays on the phone.</p>
+    <p>On Android 12 and newer the app uses the Nearby devices permission, declared as not used for location. On Android 11 and older, Android requires the location permission to scan for Bluetooth devices; the app does not read or store your location. On iOS the phone asks for Bluetooth permission.</p>
+
+    <h2>App lock and biometrics</h2>
+    <p>You can protect the diary with a PIN. The PIN is stored only as a salted hash in the phone’s keystore. If you turn on biometric unlock, the phone’s own fingerprint or face check answers yes or no. The app never receives fingerprint or face data.</p>
+
+    <h2>Home-screen widget</h2>
+    <p>On Android, an optional widget shows your latest reading on the home screen. While the app lock or discreet mode is on, it shows no values.</p>
 
     <h2>Health apps</h2>
     <p>Apple Health and Health Connect are not connected. The diary is not written to those services in this version.</p>
 
     <h2>Free trial and one-time unlock</h2>
-    <p>Every feature is free for 7 days. There is no payment during the trial and nothing renews. On Android the trial record (only its start time and the latest time the app saw) is kept on the phone in the app's storage and in Google Play services' Block Store, with cloud backup turned off, so reinstalling the app does not start a second trial. It never leaves the phone and we do not receive it. On iOS the trial starts with a free (zero-price) App Store item, so Apple records that you started it; we do not receive that record.</p>
-    <p>After 7 days the diary stays closed until a one-time unlock is owned. Your readings stay on the phone while it is closed. On Google Play the product id is <code>bpdiary_unlock</code>. The App Store uses the same one-time product. There is no subscription.</p>
+    <p>Every feature is free for 7 days. There is no payment during the trial and nothing renews. On Android the trial record (only its start time and the latest time the app saw) is kept on the phone in the app's storage and in Google Play services' Block Store, with cloud backup turned off, so reinstalling the app does not start a second trial. The same Block Store area keeps a copy of the diary database key, so the diary still opens if the phone’s keystore is reset. Neither leaves the phone and we do not receive them. On iOS the trial starts with a free (zero-price) App Store item, so Apple records that you started it; we do not receive that record.</p>
+    <p>After 7 days, adding new readings needs a one-time unlock. Until then your readings stay on the phone, and you can still read and export them. On Google Play the product id is <code>bpdiary_unlock</code>. The App Store uses the same one-time product. There is no subscription.</p>
     <p>Google Play or Apple handles billing. We do not process card numbers, and the app does not receive your card number, name, or email. The price is shown by the store. If you already bought the unlock, restore it in the app. A note that the unlock was owned can stay on the device so the app can restore it when the store cannot be reached. The app checks the store’s signature on the purchase on the phone; nothing is sent to us.</p>
 
     <h2>Backup file</h2>
